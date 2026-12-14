@@ -30,24 +30,24 @@ class products_combinations
   public function __construct()
   {
     $this->code = 'products_combinations';
-    $this->title = MODULE_PRODUCTS_COMBINATIONS_TEXT_TITLE . ' - Version: 1.0.25';
+    $this->title = MODULE_PRODUCTS_COMBINATIONS_TEXT_TITLE . ' - Version: 1.0.26';
     $this->description = '';
     $this->description .= '<a class="button btnbox" style="text-align:center;" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=edit') . '">' . BUTTON_EDIT . '</a><br />';
     $this->description .= MODULE_PRODUCTS_COMBINATIONS_TEXT_DESCRIPTION;
     if (defined('MODULE_PRODUCTS_COMBINATIONS_STATUS')) {
-      $this->description .= '<a class="button btnbox but_green" style="text-align:center;" onclick="this.blur();" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=update') . '">Update</a><br /><br />';
+      $this->description .= '<a class="button btnbox but_green" style="text-align:center;" onclick="this.blur(); return postLink(this, event);" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=update') . '">Update</a><br /><br />';
       // Button xtc_restock und Template ändern
-      $this->description .= '<a class="button btnbox but_green" style="text-align:center;" onclick="return confirmLink(\'' . sprintf(MODULE_PRODUCTS_COMBINATIONS_BUTTON_MODIFYTPL_CONFIRM, CURRENT_TEMPLATE) . '\', \'\' ,this);" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=custom&func=moddifytpl') . '">' . MODULE_PRODUCTS_COMBINATIONS_BUTTON_MODIFYTPL . '</a><br />';
+      $this->description .= '<a class="button btnbox but_green" style="text-align:center;" onclick="return confirmPostLink(\'' . sprintf(MODULE_PRODUCTS_COMBINATIONS_BUTTON_MODIFYTPL_CONFIRM, CURRENT_TEMPLATE) . '\', \'\' ,this);" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=custom&func=moddifytpl') . '">' . MODULE_PRODUCTS_COMBINATIONS_BUTTON_MODIFYTPL . '</a><br />';
       $this->description .= MODULE_PRODUCTS_COMBINATIONS_BUTTON_MODIFYTPL_DESC;
       // Button xtc_restock und Template wiederherstellen
-      $this->description .= '<a class="button btnbox but_red" style="text-align:center;" onclick="return confirmLink(\'' . sprintf(MODULE_PRODUCTS_COMBINATIONS_BUTTON_RESTORETPL_CONFIRM, CURRENT_TEMPLATE) . '\', \'\' ,this);" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=custom&func=restoretpl') . '">' . MODULE_PRODUCTS_COMBINATIONS_BUTTON_RESTORETPL . '</a><br />';
+      $this->description .= '<a class="button btnbox but_red" style="text-align:center;" onclick="return confirmPostLink(\'' . sprintf(MODULE_PRODUCTS_COMBINATIONS_BUTTON_RESTORETPL_CONFIRM, CURRENT_TEMPLATE) . '\', \'\' ,this);" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=custom&func=restoretpl') . '">' . MODULE_PRODUCTS_COMBINATIONS_BUTTON_RESTORETPL . '</a><br />';
       $this->description .= MODULE_PRODUCTS_COMBINATIONS_BUTTON_RESTORETPL_DESC;
       $this->properties = array('process_key' => false);
     }
     if (!$this->isMmlcInstalled()) {
-      $this->description .= '<a class="button btnbox but_red" style="text-align:center;" onclick="return confirmLink(\'' . MODULE_PRODUCTS_COMBINATIONS_DONTREMOVETABLE . '\', \'\' ,this);" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=custom&func=delfilesnotable') . '">' . MODULE_PRODUCTS_COMBINATIONS_BUTTON_DELETE_NOTABLE . '</a><br />';
+      $this->description .= '<a class="button btnbox but_red" style="text-align:center;" onclick="return confirmPostLink(\'' . MODULE_PRODUCTS_COMBINATIONS_DONTREMOVETABLE . '\', \'\' ,this);" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=custom&func=delfilesnotable') . '">' . MODULE_PRODUCTS_COMBINATIONS_BUTTON_DELETE_NOTABLE . '</a><br />';
       $this->description .= MODULE_PRODUCTS_COMBINATIONS_BUTTON_DELETE_NOTABLE_DESC;
-      $this->description .= '<a class="button btnbox but_red" style="text-align:center;" onclick="return confirmLink(\'' . MODULE_PRODUCTS_COMBINATIONS_REMOVE . '\', \'\' ,this);" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=custom&func=delfiles') . '">' . MODULE_PRODUCTS_COMBINATIONS_BUTTON_DELETE . '</a><br />';
+      $this->description .= '<a class="button btnbox but_red" style="text-align:center;" onclick="return confirmPostLink(\'' . MODULE_PRODUCTS_COMBINATIONS_REMOVE . '\', \'\' ,this);" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=custom&func=delfiles') . '">' . MODULE_PRODUCTS_COMBINATIONS_BUTTON_DELETE . '</a><br />';
       $this->description .= MODULE_PRODUCTS_COMBINATIONS_BUTTON_DELETE_DESC;
     }
     $this->sort_order = defined('MODULE_PRODUCTS_COMBINATIONS_SORT_ORDER') ? MODULE_PRODUCTS_COMBINATIONS_SORT_ORDER : 0;

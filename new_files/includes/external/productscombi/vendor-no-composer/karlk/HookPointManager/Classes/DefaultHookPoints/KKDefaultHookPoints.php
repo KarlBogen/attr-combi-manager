@@ -29,6 +29,15 @@ class KKDefaultHookPoints
       'name' => 'hpm-default-admin-categories-view-small-buttons',
       'module' => 'robinthehood/hook-point-manager',
       'file' => 'includes/modules/categories_view.php',
+      'hash' => 'ad91ac1239efeade11461e98759f4617',
+      'line' => 714,
+      'include' => 'includes/extra/hpm/categories_view/small_buttons/'
+    ], ['3.3.1']);
+
+    $hookPointManager->registerHookPoint([
+      'name' => 'hpm-default-admin-categories-view-small-buttons',
+      'module' => 'robinthehood/hook-point-manager',
+      'file' => 'includes/modules/categories_view.php',
       'hash' => '0b1a129b0ad555d5a318b395fb9896b6',
       'line' => 714,
       'include' => 'includes/extra/hpm/categories_view/small_buttons/'
@@ -146,6 +155,15 @@ class KKDefaultHookPoints
       'name' => 'hpm-default-admin-categories-view-side-buttons',
       'module' => 'robinthehood/hook-point-manager',
       'file' => 'includes/modules/categories_view.php',
+      'hash' => 'ad91ac1239efeade11461e98759f4617',
+      'line' => 1019,
+      'include' => 'includes/extra/hpm/categories_view/side_buttons/'
+    ], ['3.3.1']);
+
+    $hookPointManager->registerHookPoint([
+      'name' => 'hpm-default-admin-categories-view-side-buttons',
+      'module' => 'robinthehood/hook-point-manager',
+      'file' => 'includes/modules/categories_view.php',
       'hash' => '0b1a129b0ad555d5a318b395fb9896b6',
       'line' => 1019,
       'include' => 'includes/extra/hpm/categories_view/side_buttons/'
@@ -258,6 +276,15 @@ class KKDefaultHookPoints
       'line' => 974,
       'include' => 'includes/extra/hpm/categories_view/side_buttons/'
     ], ['2.0.0.0']);
+
+    $hookPointManager->registerHookPoint([
+      'name' => 'hpm-default-admin-new-product-buttons',
+      'module' => 'robinthehood/hook-point-manager',
+      'file' => 'includes/modules/new_product.php',
+      'hash' => 'd86f71e4358aac72e901c651906c787f',
+      'line' => 283,
+      'include' => 'includes/extra/hpm/new_product/buttons/'
+    ], ['3.3.1']);
 
     $hookPointManager->registerHookPoint([
       'name' => 'hpm-default-admin-new-product-buttons',
