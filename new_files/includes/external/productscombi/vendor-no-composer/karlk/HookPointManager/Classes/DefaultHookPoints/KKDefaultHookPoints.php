@@ -32,7 +32,7 @@ class KKDefaultHookPoints
       'hash' => 'ad91ac1239efeade11461e98759f4617',
       'line' => 714,
       'include' => 'includes/extra/hpm/categories_view/small_buttons/'
-    ], ['3.3.1']);
+    ], ['3.3.1', '3.3.2']);
 
     $hookPointManager->registerHookPoint([
       'name' => 'hpm-default-admin-categories-view-small-buttons',
@@ -158,7 +158,7 @@ class KKDefaultHookPoints
       'hash' => 'ad91ac1239efeade11461e98759f4617',
       'line' => 1019,
       'include' => 'includes/extra/hpm/categories_view/side_buttons/'
-    ], ['3.3.1']);
+    ], ['3.3.1', '3.3.2']);
 
     $hookPointManager->registerHookPoint([
       'name' => 'hpm-default-admin-categories-view-side-buttons',
@@ -284,7 +284,7 @@ class KKDefaultHookPoints
       'hash' => 'd86f71e4358aac72e901c651906c787f',
       'line' => 283,
       'include' => 'includes/extra/hpm/new_product/buttons/'
-    ], ['3.3.1']);
+    ], ['3.3.1', '3.3.2']);
 
     $hookPointManager->registerHookPoint([
       'name' => 'hpm-default-admin-new-product-buttons',

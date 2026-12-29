@@ -30,7 +30,7 @@ class products_combinations
   public function __construct()
   {
     $this->code = 'products_combinations';
-    $this->title = MODULE_PRODUCTS_COMBINATIONS_TEXT_TITLE . ' - Version: 1.0.26';
+    $this->title = MODULE_PRODUCTS_COMBINATIONS_TEXT_TITLE . ' - Version: 1.0.27';
     $this->description = '';
     $this->description .= '<a class="button btnbox" style="text-align:center;" href="' . xtc_href_link(FILENAME_MODULE_EXPORT, 'set=system&module=' . $this->code . '&action=edit') . '">' . BUTTON_EDIT . '</a><br />';
     $this->description .= MODULE_PRODUCTS_COMBINATIONS_TEXT_DESCRIPTION;

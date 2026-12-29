@@ -1,7 +1,11 @@
 UNRELEASED
 
+
+1.0.27 [29.12.2026]
+- Update für Shopversion 3.3.2
+
 1.0.26 [14.12.2026]
-- Update für Shopversion 3.3.0
+- Update für Shopversion 3.3.1
 - angepasst an das Bootstrap5-Modul BS5_AGI_REDUCE_CART
 - automatische Templateänderungen angepasst
 - Neue Option im Systemmodul "Dateien löschen, Tabellen beibehalten"

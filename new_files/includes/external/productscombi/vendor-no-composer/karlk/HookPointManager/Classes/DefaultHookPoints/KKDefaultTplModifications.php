@@ -58,6 +58,7 @@ class KKDefaultTplModifications
       case '3.2.1':
       case '3.3.0':
       case '3.3.1':
+      case '3.3.2':
         $ModData[] = $this->getSumoselectData300();
         $ModData[] = $this->getSumoselectData300nova();
         $TplModData300 = $this->getProductInfoData300();
@@ -79,6 +80,7 @@ class KKDefaultTplModifications
       case '3.2.1':
       case '3.3.0':
       case '3.3.1':
+      case '3.3.2':
       default:
         $ModData[] = $this->getSumoselectData2070();
         $ModData[] = $this->getExtraDefaultData();
